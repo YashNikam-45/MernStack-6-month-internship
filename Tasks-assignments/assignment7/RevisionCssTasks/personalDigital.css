@@ -1,0 +1,22 @@
+.profileContainer{
+    margin: 50px;
+    padding: 50px;
+    background-color: bisque;
+    text-align: center;
+}
+.socialMediaLogo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    font-size: xx-large;
+    color: blueviolet;
+}
+.icon:hover{
+    color: rgb(53, 64, 116);
+}
+.description{
+    color: rgb(43, 32, 43);
+}
+.name{
+    color: rgb(43, 67, 122);
+}
