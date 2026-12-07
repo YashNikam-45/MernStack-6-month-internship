@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let systemGeneratedNumber = Math.floor(Math.random() * 10) + 1;
+        console.log(systemGeneratedNumber)
+
+        do{
+            userNumber = parseInt(prompt("Enter a number"));
+            console.log(userNumber);
+            if(userNumber > systemGeneratedNumber){
+                console.log("Number is Too high")
+            }
+            else if(userNumber < systemGeneratedNumber){
+                console.log("Number is too Low");
+            }
+        }while(userNumber !== systemGeneratedNumber)
+        console.log("Congratulation you find the number");
+    </script>
+</body>
+</html>
