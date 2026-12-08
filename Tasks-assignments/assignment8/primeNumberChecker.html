@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        num = prompt("Enter a number")
+        isPrime = true
+        if(num <= 1){
+            isPrime = false
+        }
+        else{
+            for(let i=2; i<=num; i++){
+                if(num % i === 0){
+                   isPrime = false
+                   break
+                }
+            }
+        }
+
+        if(isPrime === true){
+            console.log("Number is prime")
+        }
+        else{
+            console.log("Number is not Prime")
+        }
+    </script>
+</body>
+</html>
