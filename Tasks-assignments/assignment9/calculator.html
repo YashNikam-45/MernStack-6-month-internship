@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="calculator.css"/>
+</head>
+<body>
+    <div class="container">
+        <h1 class="calculatorHeading">CALCULATOR</h1>
+        <div class="formContainer">
+            <div>
+                <label>Enter Number 1 : </label>
+                <input type="text" class="number1" id="num1">
+            </div>
+            <div>
+                <label>Enter Number 2 : </label>
+                <input type="text" class="number1" id="num2">
+            </div>
+            
+            <button onclick="addition()">Add</button>
+            <button onclick="substraction()">Subsract</button>
+            <button onclick="division()">Divide</button>
+            <button onclick="multiplication()">Multiply</button>
+
+            <h1 id="result">Result : </h1>
+        </div>
+    </div>
+    <script src="calculator.js"></script>
+</body>
+</html>
