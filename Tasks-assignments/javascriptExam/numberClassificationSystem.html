@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num = Number(prompt("Enter a number"))
+        // checking the number positive, negative, zero.
+        if(num > 0){
+            console.log("Number is Positive")
+        }
+        else if(num < 0){
+            console.log("Number is Negative")
+        }
+        else if(num === 0){
+            console.log("Number is Zero")
+        }
+
+        // checking the number is odd or even
+        if(num%2 === 0){
+            console.log("Number is Even")
+        }
+        else{
+            console.log("Number is odd")
+        }
+
+        // checking the Divisible by 3 and 5
+        if(num%3 === 0){
+            console.log("Number is divisible by 3")
+        }
+        if(num%5 === 0){
+            console.log("Number is divisible by 5")
+        }
+
+        // checking the digit of number
+        let digits = Math.abs(num).toString();
+        if(digits.length === 2){
+            console.log("Number is 2 digit")
+        }
+        else if(digits.length === 3){
+            console.log("Number is 3 digit")
+        }
+    </script>
+</body>
+</html>
