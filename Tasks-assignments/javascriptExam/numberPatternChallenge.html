@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //printing in sequence
+        num = Number(prompt("Enter a number"))
+        for(let i=1; i<=num; i++){
+            let pattern = "";
+            for(let j=1; j<=i; j++){
+                pattern += j;
+            }
+            console.log(pattern);
+        }
+        //printing in reverse
+        for(let i = num; i >= 1; i--){
+        let pattern = "";
+        for(let j = 1; j <= i; j++){
+            pattern += j;
+        }
+        console.log(pattern);
+}
+    </script>
+</body>
+</html>

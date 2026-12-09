@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h1>Digital Withdrawal ATM system</h1>
+        <div>
+            <input placeholder="Enter a amount" type="number" id="amount"/>
+        </div>
+        <button onclick="checkBalance()">Check Balance</button>
+        <button onclick="depositMoney()">Deposit Money</button>
+        <button onclick="withdrawalMoney()">Withdrawl Money</button>
+        <button onclick="Exit()">Exit</button>
+        <h1 id="result"></h1>
+    </div>
+    <script>
+        initialAmount = 10000
+        function checkBalance(){
+           let amountElement = document.getElementById("amount").value 
+            document.getElementById("result").innerText = Number(initialAmount)+Number(amountElement)
+        }
+        function depositMoney(){
+            let amountElement = document.getElementById("amount").value 
+            document.getElementById("result").innerText = Number(amountElement) + 10000
+        }
+        function withdrawalMoney(){
+            let amountElement = document.getElementById("amount").value 
+            document.getElementById("result").innerText = Number(amountElement) - 10000
+        }
+        function Exit(){
+            document.getElementById("result").innerText = "Nice to work with you.. see you again"
+        }
+    </script>
+</body>
+</html>
