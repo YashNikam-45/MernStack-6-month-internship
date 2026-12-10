@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let username = prompt("Enter your username");
+      let isValid = true;
+      let hasNumber = false;
+      let reason = "";
+
+      // 1. Check minimum length
+      if (username.length < 5) {
+        isValid = false;
+        reason = "Username must contain at least 5 characters.";
+      }
+      // 2. Check spaces
+      else if (username.includes(" ")) {
+        isValid = false;
+        reason = "Username must not contain spaces.";
+      }
+      // 3. Check starting character (must be alphabet)
+      else if (
+        !(
+          (username[0] >= "a" && username[0] <= "z") ||
+          (username[0] >= "A" && username[0] <= "Z")
+        )
+      ) {
+        isValid = false;
+        reason = "Username must start with an alphabet.";
+      }
+      // 4. Check whether username contains at least one number
+      else {
+        for (let i = 0; i < username.length; i++) {
+          if (username[i] >= "0" && username[i] <= "9") {
+            hasNumber = true;
+            break;
+          }
+        }
+        if (!hasNumber) {
+          isValid = false;
+          reason = "Username must contain at least one number.";
+        }
+        // 5. Check last character (must not be a number)
+        else if (
+          username[username.length - 1] >= "0" &&
+          username[username.length - 1] <= "9"
+        ) {
+          isValid = false;
+          reason = "Username must not end with a number.";
+        }
+      }
+      // Display result
+      if (isValid) {
+        console.log("Valid Username");
+      } else {
+        console.log("Invalid Username");
+        console.log("Reason: " + reason);
+      }
+    </script>
+  </body>
+</html>
