@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Operation on string Javascript</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <div class="container_">
+      <div class="heading-container bg-custom p-3">
+        <h1 class="text-center text-3xl font-bold text-white">
+          Operation On String In Javascript
+        </h1>
+      </div>
+      <div>
+        <div class="form-floating mb-3 mt-3 ">
+          <input
+            type="text"
+            class="form-control"
+            id="inputTxt"
+            placeholder="Enter a string"
+          />
+          <label for="inputTxt">Enter a string</label>
+        </div>
+        <div class="text-center">
+          <button class="button btn btn-secondary p-3 rounded-pill" id="result">
+            Result
+          </button>
+        </div>
+      </div>
+      <div class="container mt-3">
+        <div class="row">
+          <div class="col">
+            <button class="btn btn-success btn-sm" onclick="checkVowels()">check vowels</button>
+          </div>
+          <div class="col">
+            <button class="btn btn-success btn-sm" onclick="checkconsonents()">check consonents</button>
+          </div>
+          <div class="col">
+            <button class="btn btn-success btn-sm" onclick="countSpaces()">count spaces</button>
+          </div>
+          <div class="col">
+            <button class="btn btn-success btn-sm" onclick="countNewlines()">count newlines</button>
+          </div>
+          <div class="col">
+            <button class="btn btn-success btn-sm" onclick="smallCase()">convert to small case</button>
+          </div>
+          <div class="col">
+            <button class="btn btn-success btn-sm" onclick="capitalize()">capitalize the string</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container mt-3 ">
+        <div class="row">
+          <div class="col">
+            <button class="btn btn-success btn-sm" onclick="titleCase()">Title Case</button>
+          </div>
+          <div class="col">
+            <button class="btn btn-success btn-sm" onclick="checkPallindrome()">check pallindrome</button>
+          </div>
+          <div class="col">
+            <button class="btn btn-success btn-sm" onclick="ExtractFword()">Extract First word</button>
+          </div>
+          <div class="col">
+            <button class="btn btn-success btn-sm" onclick="replaceSpaces()">replace all spaces with hyphens</button>
+          </div>
+          <div class="col">
+            <button class="btn btn-success btn-sm" onclick="reverse()">Reverse the characters</button>
+          </div>
+          <div class="col">
+            <button class="btn btn-success btn-sm" onclick="sortWords()">sort the words</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <h1 id="shownResult">Result will appear here ...</h1>
+      </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

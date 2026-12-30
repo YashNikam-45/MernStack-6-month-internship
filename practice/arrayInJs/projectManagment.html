@@ -1,17 +1,20 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Project Management System</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-</head>
-<body>
-
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
     <div class="text-center mt-2 rounded">
-        <h1>Project Management System</h1>
+      <h1>Project Management System</h1>
     </div>
 
     <!-- <nav class="d-flex ">
@@ -20,28 +23,162 @@
     </nav> -->
 
     <div class="container">
-        <button class="btn btn-primary w-100 mt-3 mb-2">Add New Project</button>
-        <table class="table table-strip mb-0" border="2">
-            <thead class="sticky-top bg-secondary">
-                <tr>
-                    <th scope="col">#</th>
-                    <th scope="col">Project Title (Details)</th>
-                    <th scope="col">Department</th>
-                    <th scope="col">Start Date</th>
-                    <th scope="col">End Date</th>
-                    <th scope="col">Priority</th>
-                    <th scope="col">Status</th>
-                    <th scope="col">Actions</th>
-                </tr>
-            </thead>
+      <button
+        type="button"
+        data-bs-toggle="modal"
+        data-bs-target="#exampleModal"
+        class="btn btn-primary w-100 mt-3 mb-2"
+      >
+        Add New Project
+      </button>
+      <table class="table table-strip mb-0">
+        <thead class="sticky-top bg-secondary">
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col">Project Title (Details)</th>
+            <th scope="col">Department</th>
+            <th scope="col">Start Date</th>
+            <th scope="col">End Date</th>
+            <th scope="col">Priority</th>
+            <th scope="col">Status</th>
+            <th scope="col">Actions</th>
+          </tr>
+        </thead>
 
-            <tbody id="projectList">
-                
-            </tbody>
-        </table>
+        <tbody id="projectList"></tbody>
+      </table>
+    </div>
+
+    <div
+      class="modal fade"
+      id="exampleModal"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="exampleModalLabel">Modal title</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="container mt-5">
+        <div class="card shadow p-4">
+            <h3 class="mb-4">Add New Project</h3>
+
+            <form id="projectForm">
+
+                <!-- Project Details -->
+                <div class="mb-3">
+                    <label for="projectDetails" class="form-label">
+                        Project Title (Details)
+                    </label>
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="projectDetails"
+                        placeholder="Enter project details"
+                        required
+                    >
+                </div>
+
+                <!-- Department -->
+                <div class="mb-3">
+                    <label for="department" class="form-label">
+                        Department
+                    </label>
+                    <select class="form-select" id="department" required>
+                        <option value="">Select Department</option>
+                        <option value="Backend">Backend</option>
+                        <option value="AI">AI</option>
+                        <option value="DevOps">DevOps</option>
+                        <option value="HR">HR</option>
+                        <option value="Marketing">Marketing</option>
+                        <option value="Development">Development</option>
+                        <option value="QA">QA</option>
+                        <option value="Security">Security</option>
+                    </select>
+                </div>
+
+                <!-- Start Date -->
+                <div class="mb-3">
+                    <label for="startDate" class="form-label">
+                        Start Date
+                    </label>
+                    <input
+                        type="date"
+                        class="form-control"
+                        id="startDate"
+                        required
+                    >
+                </div>
+
+                <!-- End Date -->
+                <div class="mb-3">
+                    <label for="endDate" class="form-label">
+                        End Date
+                    </label>
+                    <input
+                        type="date"
+                        class="form-control"
+                        id="endDate"
+                        required
+                    >
+                </div>
+
+                <!-- Priority -->
+                <div class="mb-3">
+                    <label for="priority" class="form-label">
+                        Priority
+                    </label>
+                    <select class="form-select" id="priority" required>
+                        <option value="">Select Priority</option>
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                    </select>
+                </div>
+
+                <!-- Status -->
+                <div class="mb-3">
+                    <label for="status" class="form-label">
+                        Status
+                    </label>
+                    <select class="form-select" id="status" required>
+                        <option value="">Select Status</option>
+                        <option value="Pending">Pending</option>
+                        <option value="In Progress">In Progress</option>
+                        <option value="Completed">Completed</option>
+                    </select>
+                </div>
+
+                <!-- Buttons -->
+                <button type="submit" class="btn btn-primary">
+    Add Project
+</button>
+
+                <button type="reset" class="btn btn-secondary">
+                    Reset
+                </button>
+
+                </form>
+
+          </div>
+        </div>
+      </div>
     </div>
 
     <script src="script.js"></script>
-    <script src="https://kit.fontawesome.com/ce11ca681c.js" crossorigin="anonymous"></script>
-</body>
+    <script
+      src="https://kit.fontawesome.com/ce11ca681c.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
 </html>
