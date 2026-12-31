@@ -1,0 +1,33 @@
+
+body {
+    background-color: #F8FAFC;
+}
+
+h1 {
+    color: #243247;
+    font-weight: 700;
+    margin: 20px;
+    padding: 10px;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+h1:hover {
+    background-color: white;
+}
+
+.table {
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead th {
+    background-color: #243247;
+    color: white;
+}
+
+.modal-content {
+    border-radius: 10px;
+}
